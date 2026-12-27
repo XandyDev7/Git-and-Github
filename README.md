@@ -34,7 +34,7 @@ num = int(input('enter a value:'))
 if num % 2 ==0:
    print (f' the valor  {num} is even number')
 else :
-  print(f' the valor {num} is odd number')
+   print(f' the valor {num} is odd number')
 
 
 
