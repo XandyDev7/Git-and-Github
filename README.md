@@ -1,6 +1,6 @@
-# Hii there
-## welcome at my page
-### i'm learning anythings about git and github
+# Hi there
+## welcome to my page
+### i'm learning anythings about how to use git and github
 
 then this is just a "sketch"
 
